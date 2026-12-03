@@ -6,6 +6,7 @@ Resume pages for Krishna Koushik Padigala.
 |---|---|
 | General resume | https://krishk2.github.io/resume/ |
 | Nasdaq | https://krishk2.github.io/nasdaq/resume/ |
+| Honeywell | https://krishk2.github.io/honeywell/resume/ |
 
 ## Add or update a resume
 
